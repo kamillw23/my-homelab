@@ -17,21 +17,21 @@ spec:
     chart:
         spec:
             chart: zigbee2mqtt
-            version: '2.9.2'
+            version: "2.9.2"
             sourceRef:
                 kind: HelmRepository
                 name: zigbee2mqtt
                 namespace: home-assistant
             interval: 10m
     valuesFrom:
-        -   kind: ConfigMap
-            name: z2m-statefulset
-            valuesKey: statefulset.yaml
-        -   kind: ConfigMap
-            name: z2m-zigbee2mqtt
-            valuesKey: zigbee2mqtt.yaml
-        -   kind: Secret
-            name: z2m-devices
-            valuesKey: devices.yaml
+        - kind: ConfigMap
+          name: z2m-statefulset
+          valuesKey: statefulset.yaml
+        - kind: ConfigMap
+          name: z2m-zigbee2mqtt
+          valuesKey: zigbee2mqtt.yaml
+        - kind: Secret
+          name: z2m-devices
+          valuesKey: devices.yaml
 
     values: {}
